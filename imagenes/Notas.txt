@@ -1,0 +1,7 @@
+MELIDES  |  Cámaras panorámicas
+Origen: MELIDES 2-sin muebles.glb, geometría optimizada de la vivienda.
+Proyección equirectangular completa 360° × 180°, 8192 × 4096 px. Centro de la imagen = dirección de mirada. Horizonte en el 50 %. Sin inclinación ni alabeo.
+Coordenadas del GLB en sus unidades originales (mm). Y vertical. Giro alrededor de +Y, partiendo de -Z. Las columnas de dirección son un vector unitario. Para trabajar en metros, divide las posiciones por 1000.
+El campo visual y el aspecto solo sirven para recuperar el encuadre rectilíneo de referencia. Para renderizar la esfera utiliza siempre la proyección equirectangular completa.
+Posiciones estimadas visualmente a partir de las seis referencias. Las dos suites y los dos baños son variantes del mismo espacio. Se ha ocultado la hoja de acceso al baño y el panel opaco de ducha (nodos 1220 y 1326) para mostrar el interior. Se omiten vidrios, vegetación y elementos remotos. Se usa suelo neutro. Los huecos sin carpintería y los detalles ausentes se mantienen sin completar.
+Para el render final conserva el horizonte, el punto de vista y el formato 2:1. Usa la referencia correspondiente para los materiales.
